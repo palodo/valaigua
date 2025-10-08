@@ -30,7 +30,7 @@ const DemoSection = () => {
               <Button 
                 size="lg"
                 className="bg-gradient-primary text-primary-foreground hover:opacity-90 transition-opacity shadow-soft text-lg px-8"
-                onClick={() => window.open('https://wa.me/34900000000?text=Hola,%20me%20gustaría%20solicitar%20una%20demo%20gratuita%20de%20Valaigua', '_blank')}
+                onClick={() => window.open('https://wa.me/34684779252?text=Hola,%20me%20gustaría%20solicitar%20una%20demo%20gratuita%20de%20Valaigua', '_blank')}
               >
                 <Calendar className="mr-2 h-5 w-5" />
                 Reservar Demo
@@ -39,7 +39,7 @@ const DemoSection = () => {
                 size="lg"
                 variant="outline"
                 className="border-primary text-primary hover:bg-primary/10 text-lg px-8"
-                onClick={() => window.location.href = 'tel:+34900000000'}
+                onClick={() => window.location.href = 'tel:+34684779252'}
               >
                 <Phone className="mr-2 h-5 w-5" />
                 Llamar Ahora
@@ -52,19 +52,19 @@ const DemoSection = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <a 
-                  href="tel:+34900000000" 
+                  href="tel:+34684779252" 
                   className="flex items-center gap-2 text-foreground hover:text-primary transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  <span>+34 900 000 000</span>
+                  <span>+34 684 779 252</span>
                 </a>
                 <span className="hidden sm:inline text-muted-foreground">•</span>
                 <a 
-                  href="mailto:info@valaigua.com" 
+                  href="mailto:clientes@valaigua.com" 
                   className="flex items-center gap-2 text-foreground hover:text-primary transition-colors"
                 >
                   <Mail className="h-4 w-4" />
-                  <span>info@valaigua.com</span>
+                  <span>clientes@valaigua.com</span>
                 </a>
               </div>
             </div>
