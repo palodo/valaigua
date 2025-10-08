@@ -3,7 +3,9 @@ import { Button } from "./ui/button";
 import { Droplet, Wind, GlassWater, ArrowRight } from "lucide-react";
 import purifierImg from "@/assets/purifier.jpg";
 import ozoneImg from "@/assets/ozone-system.jpg";
-import fountainImg from "@/assets/water-fountain.jpg";
+import fountainImg from "@/assets/fuente.png";
+#import fountainImg from "@/assets/water-fountain.jpg";
+
 
 const products = [
   {
