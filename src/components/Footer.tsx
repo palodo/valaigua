@@ -1,4 +1,4 @@
-import { Droplets } from "lucide-react";
+import logo from "@/assets/valaigua-logo.png";
 
 const Footer = () => {
   return (
@@ -7,10 +7,11 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           <div className="space-y-4">
             <div className="flex items-center gap-2">
-              <div className="bg-gradient-primary p-2 rounded-lg">
-                <Droplets className="h-5 w-5 text-primary-foreground" />
-              </div>
-              <span className="font-bold text-foreground">VALAIGUA</span>
+              <img 
+                src={logo} 
+                alt="Valaigua Essence" 
+                className="h-10 w-auto"
+              />
             </div>
             <p className="text-sm text-muted-foreground">
               Soluciones avanzadas para el tratamiento y purificación del agua.
@@ -29,8 +30,9 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold text-foreground mb-4">Empresa</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><a href="#" className="hover:text-primary transition-colors">Acerca de</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Contacto</a></li>
+              <li><a href="#home" className="hover:text-primary transition-colors">Home</a></li>
+              <li><a href="#acerca" className="hover:text-primary transition-colors">Acerca de Valaigua</a></li>
+              <li><a href="#demo" className="hover:text-primary transition-colors">Contacto</a></li>
               <li><a href="#" className="hover:text-primary transition-colors">Política de Empresa</a></li>
             </ul>
           </div>

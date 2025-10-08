@@ -1,10 +1,11 @@
 import { Button } from "./ui/button";
-import { Droplets, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import heroImage from "@/assets/hero-water.jpg";
+import logo from "@/assets/valaigua-logo.png";
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
       {/* Background Image */}
       <div 
         className="absolute inset-0 z-0"
@@ -27,9 +28,17 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-20 container mx-auto px-4 text-center">
         <div className="max-w-4xl mx-auto space-y-8 animate-fade-in">
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-card/80 backdrop-blur-sm rounded-full border border-border shadow-soft">
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-card/90 backdrop-blur-sm rounded-full border border-border shadow-soft">
             <Sparkles className="h-4 w-4 text-accent" />
             <span className="text-sm font-medium text-foreground">Tecnología de Purificación Avanzada</span>
+          </div>
+
+          <div className="flex justify-center mb-6">
+            <img 
+              src={logo} 
+              alt="Valaigua Essence" 
+              className="h-32 md:h-40 w-auto animate-float"
+            />
           </div>
 
           <h1 className="text-5xl md:text-7xl font-bold leading-tight">
@@ -48,14 +57,15 @@ const Hero = () => {
             <Button 
               size="lg"
               className="bg-gradient-primary text-primary-foreground hover:opacity-90 transition-opacity shadow-glow text-lg px-8"
+              onClick={() => document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth' })}
             >
-              <Droplets className="mr-2 h-5 w-5" />
               Solicitar Demo Gratis
             </Button>
             <Button 
               size="lg"
               variant="outline"
-              className="border-primary text-primary hover:bg-primary/10 text-lg px-8"
+              className="border-primary text-primary hover:bg-primary/10 text-lg px-8 bg-background/50 backdrop-blur-sm"
+              onClick={() => document.getElementById('productos')?.scrollIntoView({ behavior: 'smooth' })}
             >
               Ver Productos
             </Button>
