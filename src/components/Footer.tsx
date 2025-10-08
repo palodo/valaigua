@@ -40,9 +40,9 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold text-foreground mb-4">Contacto</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li>+34 900 000 000</li>
-              <li>info@valaigua.com</li>
-              <li>Barcelona, España</li>
+              <li>+34 684 779 252</li>
+              <li>clientes@valaigua.com</li>
+              <li>AV. Pío XII, nº1, 46009 Valencia</li>
             </ul>
           </div>
         </div>
