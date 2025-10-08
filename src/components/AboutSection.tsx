@@ -75,6 +75,7 @@ const AboutSection = () => {
             size="lg"
             variant="outline"
             className="border-primary text-primary hover:bg-primary/10 text-lg px-8 bg-background/50 backdrop-blur-sm"
+            onClick={() => document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth' })}
           >
             Más Información
           </Button>

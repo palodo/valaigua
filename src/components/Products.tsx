@@ -89,6 +89,7 @@ const Products = () => {
 
                   <Button 
                     className="w-full group/btn bg-gradient-primary text-primary-foreground hover:opacity-90 transition-opacity"
+                    onClick={() => document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth' })}
                   >
                     Más Información
                     <ArrowRight className="ml-2 h-4 w-4 group-hover/btn:translate-x-1 transition-transform" />

@@ -30,6 +30,7 @@ const DemoSection = () => {
               <Button 
                 size="lg"
                 className="bg-gradient-primary text-primary-foreground hover:opacity-90 transition-opacity shadow-soft text-lg px-8"
+                onClick={() => window.open('https://wa.me/34900000000?text=Hola,%20me%20gustaría%20solicitar%20una%20demo%20gratuita%20de%20Valaigua', '_blank')}
               >
                 <Calendar className="mr-2 h-5 w-5" />
                 Reservar Demo
@@ -38,6 +39,7 @@ const DemoSection = () => {
                 size="lg"
                 variant="outline"
                 className="border-primary text-primary hover:bg-primary/10 text-lg px-8"
+                onClick={() => window.location.href = 'tel:+34900000000'}
               >
                 <Phone className="mr-2 h-5 w-5" />
                 Llamar Ahora

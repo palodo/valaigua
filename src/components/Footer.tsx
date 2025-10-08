@@ -10,7 +10,7 @@ const Footer = () => {
               <img 
                 src={logo} 
                 alt="Valaigua Essence" 
-                className="h-10 w-auto"
+                className="h-10 w-auto drop-shadow-md"
               />
             </div>
             <p className="text-sm text-muted-foreground">

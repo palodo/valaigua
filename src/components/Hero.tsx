@@ -37,7 +37,7 @@ const Hero = () => {
             <img 
               src={logo} 
               alt="Valaigua Essence" 
-              className="h-32 md:h-40 w-auto animate-float"
+              className="h-32 md:h-40 w-auto animate-float drop-shadow-2xl"
             />
           </div>
 

@@ -10,7 +10,7 @@ const Navbar = () => {
             <img 
               src={logo} 
               alt="Valaigua Essence Logo" 
-              className="h-12 w-auto"
+              className="h-12 w-auto drop-shadow-md"
             />
           </div>
           
@@ -29,7 +29,10 @@ const Navbar = () => {
             </a>
           </div>
 
-          <Button className="bg-gradient-primary text-primary-foreground hover:opacity-90 transition-opacity shadow-soft">
+          <Button 
+            className="bg-gradient-primary text-primary-foreground hover:opacity-90 transition-opacity shadow-soft"
+            onClick={() => document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth' })}
+          >
             Contactar
           </Button>
         </div>
