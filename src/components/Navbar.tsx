@@ -1,5 +1,13 @@
 import { Button } from "./ui/button";
+import { Link } from "react-router-dom";
 import logo from "@/assets/valaigua-logo.png";
+
+const scrollToSection = (sectionId: string) => {
+  const element = document.getElementById(sectionId);
+  if (element) {
+    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+};
 
 const Navbar = () => {
   return (
@@ -15,23 +23,41 @@ const Navbar = () => {
           </div>
           
           <div className="hidden md:flex items-center gap-8">
-            <a href="#home" className="text-foreground hover:text-primary transition-colors font-medium">
+            <button 
+              onClick={() => scrollToSection('home')} 
+              className="text-foreground hover:text-primary transition-colors font-medium"
+            >
               HOME
-            </a>
-            <a href="#productos" className="text-foreground hover:text-primary transition-colors font-medium">
+            </button>
+            <button 
+              onClick={() => scrollToSection('productos')} 
+              className="text-foreground hover:text-primary transition-colors font-medium"
+            >
               Productos
-            </a>
-            <a href="#acerca" className="text-foreground hover:text-primary transition-colors font-medium">
+            </button>
+            <button 
+              onClick={() => scrollToSection('acerca')} 
+              className="text-foreground hover:text-primary transition-colors font-medium"
+            >
               Acerca de Valaigua
-            </a>
-            <a href="#demo" className="text-foreground hover:text-primary transition-colors font-medium">
+            </button>
+            <button 
+              onClick={() => scrollToSection('demo')} 
+              className="text-foreground hover:text-primary transition-colors font-medium"
+            >
               Demo Gratis
-            </a>
+            </button>
+            <Link 
+              to="/politica-de-empresa" 
+              className="text-foreground hover:text-primary transition-colors font-medium"
+            >
+              Política de Empresa
+            </Link>
           </div>
 
           <Button 
             className="bg-gradient-primary text-primary-foreground hover:opacity-90 transition-opacity shadow-soft"
-            onClick={() => document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth' })}
+            onClick={() => scrollToSection('demo')}
           >
             Contactar
           </Button>

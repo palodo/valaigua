@@ -1,6 +1,6 @@
 import { Button } from "./ui/button";
 import { Sparkles } from "lucide-react";
-import heroImage from "@/assets/hero-water.jpg";
+import heroImage from "@/assets/hero-water-new.jpg";
 import logo from "@/assets/valaigua-logo.png";
 
 const Hero = () => {

@@ -1,9 +1,9 @@
 import { Card, CardContent } from "./ui/card";
 import { Button } from "./ui/button";
 import { Droplet, Wind, GlassWater, ArrowRight } from "lucide-react";
-import purifierImg from "@/assets/purifier.jpg";
-import ozoneImg from "@/assets/ozone-system.jpg";
-import fountainImg from "@/assets/water-fountain.jpg";
+import purifierImg from "@/assets/purificador.png";
+import ozoneImg from "@/assets/ozono.jpg";
+import fountainImg from "@/assets/fuente.png";
 
 
 const products = [
