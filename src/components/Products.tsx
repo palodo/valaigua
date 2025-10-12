@@ -55,13 +55,12 @@ const Products = () => {
                 className="group hover:shadow-glow transition-all duration-500 border-border overflow-hidden bg-gradient-card animate-slide-up"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <div className="relative h-64 overflow-hidden bg-gradient-to-br from-background to-muted/30">
+                <div className="relative h-80 overflow-hidden bg-white">
                   <img 
                     src={product.image} 
                     alt={product.title}
-                    className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className={`absolute inset-0 bg-gradient-to-t ${product.color} opacity-5 group-hover:opacity-10 transition-opacity`} />
                 </div>
                 
                 <CardContent className="p-6 space-y-4">
