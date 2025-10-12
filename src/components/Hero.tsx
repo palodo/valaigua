@@ -41,7 +41,7 @@ const Hero = () => {
             />
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-bold leading-tight">
+          <h1 className="text-5xl md:text-7xl font-bold leading-tight font-display">
             <span className="block text-foreground">VALAIGUA</span>
             <span className="block bg-gradient-primary bg-clip-text text-transparent mt-2">
               ESSENCE
