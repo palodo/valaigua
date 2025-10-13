@@ -48,7 +48,7 @@ const Hero = () => {
             </span>
           </h1>
 
-          <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto font-serif font-bold">
+          <p className="text-xl md:text-2xl text-foreground max-w-2xl mx-auto font-serif font-bold">
             Limpieza con agua y ozono: sin químicos, sin residuos, solo bienestar para ti y tu hogar
           </p>
 
