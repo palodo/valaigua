@@ -1,9 +1,11 @@
 import { Card, CardContent } from "./ui/card";
 import { Button } from "./ui/button";
-import { Droplet, Wind, GlassWater, ArrowRight } from "lucide-react";
+import { Droplet, Wind, GlassWater, ArrowRight, Waves, Shield, Snowflake } from "lucide-react";
 import purifierImg from "@/assets/purificador.png";
 import ozoneImg from "@/assets/ozono.png";
 import fountainImg from "@/assets/fuentevaligua.png";
+import descalcificadorImg from "@/assets/descalcificador.png";
+import enfriadorImg from "@/assets/enfriador.jpg";
 
 
 const products = [
@@ -31,6 +33,30 @@ const products = [
     image: fountainImg,
     color: "from-accent to-primary",
   },
+  {
+    icon: Waves,
+    title: "Hidrocal o Desincrustador",
+    description: "Elimina las incrustaciones de cal en tuberías y electrodomésticos mediante impulsos electromagnéticos. Mejora el flujo del agua y prolonga la vida útil de tus instalaciones sin necesidad de productos químicos ni mantenimiento.",
+    features: ["Ecológico", "Eficiente", "Duradero"],
+    image: "", // Placeholder - se añadirá después
+    color: "from-primary to-secondary",
+  },
+  {
+    icon: Shield,
+    title: "Descalcificador",
+    description: "Suaviza el agua eliminando la cal y minerales que causan dureza. Protege tus equipos, mejora el rendimiento de tus electrodomésticos y garantiza un agua más limpia y agradable para el uso diario.",
+    features: ["Protección", "Ahorro", "Confort"],
+    image: descalcificadorImg,
+    color: "from-secondary to-primary",
+  },
+  {
+    icon: Snowflake,
+    title: "Enfriador",
+    description: "Disfruta de agua fría al instante con nuestro enfriador de alto rendimiento. Ideal para oficinas, espacios industriales o domésticos, combina diseño moderno y eficiencia energética para mantenerte siempre hidratado.",
+    features: ["Innovador", "Potente", "Elegante"],
+    image: enfriadorImg,
+    color: "from-accent to-secondary",
+  },
 ];
 
 const Products = () => {
@@ -56,11 +82,17 @@ const Products = () => {
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <div className="relative h-80 overflow-hidden bg-white">
-                  <img 
-                    src={product.image} 
-                    alt={product.title}
-                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
-                  />
+                  {product.image ? (
+                    <img 
+                      src={product.image} 
+                      alt={product.title}
+                      className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
+                    />
+                  ) : (
+                    <div className="w-full h-full flex items-center justify-center text-muted-foreground">
+                      <span className="text-sm">Imagen próximamente</span>
+                    </div>
+                  )}
                 </div>
                 
                 <CardContent className="p-6 space-y-4">
