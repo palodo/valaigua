@@ -24,12 +24,6 @@ const Navbar = () => {
           
           <div className="hidden md:flex items-center gap-8">
             <button 
-              onClick={() => scrollToSection('home')} 
-              className="text-foreground hover:text-primary transition-colors font-medium"
-            >
-              HOME
-            </button>
-            <button 
               onClick={() => scrollToSection('productos')} 
               className="text-foreground hover:text-primary transition-colors font-medium"
             >

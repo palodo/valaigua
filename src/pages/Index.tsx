@@ -9,7 +9,6 @@ import Footer from "@/components/Footer";
 const Index = () => {
   return (
     <div className="min-h-screen">
-      <div className="h-20"></div>
       <Navbar />
       <Hero />
       <Products />

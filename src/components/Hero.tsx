@@ -5,7 +5,7 @@ import logo from "@/assets/valaigua-logo.png";
 
 const Hero = () => {
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image */}
       <div 
         className="absolute inset-0 z-0"
@@ -41,14 +41,14 @@ const Hero = () => {
             />
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-bold leading-tight font-display">
+          <h1 className="text-5xl md:text-7xl font-bold leading-tight font-serif">
             <span className="block text-foreground">VALAIGUA</span>
             <span className="block bg-gradient-primary bg-clip-text text-transparent mt-2">
               ESSENCE
             </span>
           </h1>
 
-          <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto font-serif">
             Limpieza con agua y ozono: sin químicos, sin residuos, 
             <span className="text-primary font-semibold"> solo bienestar</span> para ti y tu hogar
           </p>
