@@ -1,11 +1,12 @@
 import { Card, CardContent } from "./ui/card";
 import { Button } from "./ui/button";
-import { Droplet, Wind, GlassWater, ArrowRight, Waves, Shield, Snowflake } from "lucide-react";
+import { Droplet, Sparkles, GlassWater, ArrowRight, Waves, Shield, Snowflake } from "lucide-react";
 import purifierImg from "@/assets/purificador.png";
 import ozoneImg from "@/assets/ozono.png";
 import fountainImg from "@/assets/fuentevaligua.png";
 import descalcificadorImg from "@/assets/descalcificador.png";
 import enfriadorImg from "@/assets/enfriador.jpg";
+import hidrocalImg from "@/assets/hidrocal.jpg";
 
 
 const products = [
@@ -18,7 +19,7 @@ const products = [
     color: "from-primary to-accent",
   },
   {
-    icon: Wind,
+    icon: Sparkles,
     title: "Sistema de Ozono",
     description: "Limpia, desinfecta y desodoriza con solo agua y ozono. Tecnología natural que elimina virus, bacterias y malos olores sin químicos.",
     features: ["Ecológico", "Seguro", "Eficaz"],
@@ -38,7 +39,7 @@ const products = [
     title: "Hidrocal o Desincrustador",
     description: "Elimina las incrustaciones de cal en tuberías y electrodomésticos mediante impulsos electromagnéticos. Mejora el flujo del agua y prolonga la vida útil de tus instalaciones sin necesidad de productos químicos ni mantenimiento.",
     features: ["Ecológico", "Eficiente", "Duradero"],
-    image: "", // Placeholder - se añadirá después
+    image: hidrocalImg,
     color: "from-primary to-secondary",
   },
   {

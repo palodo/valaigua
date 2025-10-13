@@ -48,9 +48,8 @@ const Hero = () => {
             </span>
           </h1>
 
-          <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto font-serif">
-            Limpieza con agua y ozono: sin químicos, sin residuos, 
-            <span className="text-primary font-semibold"> solo bienestar</span> para ti y tu hogar
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto font-serif font-bold">
+            Limpieza con agua y ozono: sin químicos, sin residuos, solo bienestar para ti y tu hogar
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
