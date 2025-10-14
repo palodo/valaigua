@@ -40,9 +40,11 @@ const AboutSection = () => {
           <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
             Somos una empresa valenciana especializada en el tratamiento y la purificación del agua, 
             comprometida con ofrecer soluciones innovadoras y sostenibles adaptadas a las necesidades 
-            de cada cliente. En Valaigua unimos la tecnología más avanzada con la experiencia de 
+            de cada cliente.
+            En Valaigua unimos la tecnología más avanzada con la experiencia de 
             nuestro equipo para garantizar agua de la máxima calidad, segura y saludable para el 
-            consumo diario. Nuestra labor nace en Valencia, tierra de tradición y progreso, desde 
+            consumo diario.
+            Nuestra labor nace en Valencia, tierra de tradición y progreso, desde 
             donde trabajamos con pasión por mejorar la calidad del agua en hogares, negocios e 
             industrias de toda la comunidad.
           </p>
