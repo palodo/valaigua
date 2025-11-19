@@ -4,7 +4,7 @@ const Footer = () => {
   return (
     <footer className="bg-card border-t border-border py-12">
       <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-4 gap-8 mb-8">
+        <div className="grid md:grid-cols-5 gap-8 mb-8">
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <img 
@@ -33,7 +33,16 @@ const Footer = () => {
               <li><a href="#home" className="hover:text-primary transition-colors">Home</a></li>
               <li><a href="#acerca" className="hover:text-primary transition-colors">Acerca de Valaigua</a></li>
               <li><a href="#demo" className="hover:text-primary transition-colors">Contacto</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Política de Empresa</a></li>
+              <li><a href="/politica-de-empresa" className="hover:text-primary transition-colors">Política de Empresa</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold text-foreground mb-4">Legal</h4>
+            <ul className="space-y-2 text-sm text-muted-foreground">
+              <li><a href="/aviso-legal" className="hover:text-primary transition-colors">Aviso Legal</a></li>
+              <li><a href="/politica-de-privacidad" className="hover:text-primary transition-colors">Política de Privacidad</a></li>
+              <li><a href="/politica-de-cookies" className="hover:text-primary transition-colors">Política de Cookies</a></li>
             </ul>
           </div>
 
