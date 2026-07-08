@@ -1,58 +1,10 @@
-# Welcome to your Lovable project
+# Valaigua Essence
 
-## Project info
+Sitio web de Valaigua Essence: sistemas de purificación de agua ecológica con agua y ozono, sin químicos y sin residuos.
 
-**URL**: https://lovable.dev/projects/ed04984e-7bbd-4ba4-ba57-0119404df217
+## Tecnologías
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/ed04984e-7bbd-4ba4-ba57-0119404df217) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
+Este proyecto está construido con:
 
 - Vite
 - TypeScript
@@ -60,14 +12,27 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
+## Empezar a trabajar en local
 
-Simply open [Lovable](https://lovable.dev/projects/ed04984e-7bbd-4ba4-ba57-0119404df217) and click on Share -> Publish.
+Requisito previo: tener instalado Node.js y npm ([instalar con nvm](https://github.com/nvm-sh/nvm#installing-and-updating)).
 
-## Can I connect a custom domain to my Lovable project?
+```sh
+# 1. Clona el repositorio.
+git clone <YOUR_GIT_URL>
 
-Yes, you can!
+# 2. Entra en el directorio del proyecto.
+cd <YOUR_PROJECT_NAME>
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+# 3. Instala las dependencias.
+npm i
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+# 4. Arranca el servidor de desarrollo con recarga automática.
+npm run dev
+```
+
+## Scripts disponibles
+
+- `npm run dev` — Servidor de desarrollo.
+- `npm run build` — Compila para producción.
+- `npm run preview` — Previsualiza la build de producción.
+- `npm run lint` — Ejecuta el linter.
